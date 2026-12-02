@@ -19,7 +19,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.Map;
 
 /**
- * Login con JWT (EP3): valida credenciales y devuelve un token firmado
+ * Login con JWT: valida credenciales y devuelve un token firmado
  * que el frontend debe enviar en "Authorization: Bearer <token>".
  */
 @Tag(name = "Autenticación", description = "Login y emisión del token JWT")

@@ -219,7 +219,7 @@ public class PedidoController {
         return m;
     }
 
-    // --- Reglas por rol (EP3): Administrador/Vendedor ven todo; Cliente solo sus pedidos ---
+    // --- Reglas por rol: Administrador/Vendedor ven todo; Cliente solo sus pedidos ---
     private boolean puedeVer(Pedido p) {
         if (!esClienteActual()) return true;
         String actual = usernameActual();

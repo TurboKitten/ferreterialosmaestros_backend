@@ -11,7 +11,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * Documentación de la API con OpenAPI 3 / Swagger UI (EP3 - paso 6).
+ * Documentación de la API con OpenAPI 3 / Swagger UI.
  *
  * <p>Swagger UI queda disponible en {@code /swagger-ui.html} y el contrato JSON
  * en {@code /v3/api-docs}. El esquema {@code bearerAuth} habilita el botón
@@ -29,7 +29,7 @@ public class OpenApiConfig {
                         .title("Ferretería Los Maestros - API REST")
                         .version("1.0.0")
                         .description("""
-                                API REST versionada del sistema Ferretería Los Maestros (DSY1104 - EP3).
+                                API REST versionada del sistema Ferretería Los Maestros (DSY1104 - ET).
 
                                 **Flujo de autenticación**
                                 1. Ejecutar `POST /api/v1/auth/login` con un usuario y contraseña válidos.

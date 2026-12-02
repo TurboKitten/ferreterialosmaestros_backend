@@ -21,7 +21,7 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 import java.util.List;
 
 /**
- * Seguridad JWT + roles (EP3):
+ * Seguridad JWT + roles:
  * - ADMINISTRADOR: acceso total (CRUD productos, usuarios, pedidos).
  * - VENDEDOR: puede ver productos y pedidos (GET), y crear ventas (POST pedidos).
  * - CLIENTE: solo la tienda (ver productos y crear/ver sus propios pedidos).
